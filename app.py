@@ -61,7 +61,7 @@ PAGE = """
 <div class="container">
 
 <h1>Library Book Tracker - Version 2</h1>
-<p>Manage library books easily.</p>
+<p>Welcome to our Digital Library Management System!</p>
 
 <h2>Add Book</h2>
 
