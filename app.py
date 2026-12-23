@@ -60,7 +60,7 @@ PAGE = """
 <body>
 <div class="container">
 
-<h1>Library Book Tracker</h1>
+<h1>Library Book Tracker - Version 2</h1>
 <p>Manage library books easily.</p>
 
 <h2>Add Book</h2>
